@@ -62,3 +62,6 @@ Para construir um projeto eficiente e sustentável, foram seguidas as seguintes 
 ### 💡 Aprendizados Principais
 
 Este projeto proporcionou um aprofundamento significativo nas capacidades do Power BI para tratamento de dados complexos. Desde a ingestão de múltiplos formatos e a manipulação detalhada no Power Query com a linguagem M, até a otimização de caminhos e a garantia da qualidade dos dados, a experiência reforçou a importância de um processo de ETL bem estruturado. A capacidade de lidar com dados heterogêneos, a flexibilidade dos parâmetros e a aplicação de boas práticas de otimização são essenciais para criar soluções de BI robustas, escaláveis e de fácil manutenção, fornecendo insights valiosos para a tomada de decisão.
+
+<img width="1287" height="728" alt="image" src="https://github.com/user-attachments/assets/481758eb-4e6f-4804-8526-0448a6269f52" />
+
